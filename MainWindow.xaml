@@ -1,0 +1,29 @@
+﻿<Window x:Class="ikt.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ikt"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Label x:Name="ker" Content="Label" HorizontalAlignment="Left" Margin="547,60,0,0" VerticalAlignment="Top"/>
+        <Label x:Name="nem" Content="Label" HorizontalAlignment="Left" Margin="547,91,0,0" VerticalAlignment="Top"/>
+        <Label x:Name="szul" Content="Label" HorizontalAlignment="Left" Margin="547,122,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.4,0.479"/>
+        <Label x:Name="fiz" Content="Label" HorizontalAlignment="Left" Margin="547,153,0,0" VerticalAlignment="Top"/>
+        <Label x:Name="erz" Content="Label" HorizontalAlignment="Left" Margin="547,184,0,0" VerticalAlignment="Top"/>
+        <Label x:Name="ment" Content="Label" HorizontalAlignment="Left" Margin="547,215,0,0" VerticalAlignment="Top"/>
+        <Label Content="Keresztnév:" HorizontalAlignment="Left" Margin="466,60,0,0" VerticalAlignment="Top"/>
+        <Label Content="Mentális érték:" HorizontalAlignment="Left" Margin="457,215,0,0" VerticalAlignment="Top"/>
+        <Label Content="Érzelmi érték:" HorizontalAlignment="Left" Margin="460,184,0,0" VerticalAlignment="Top"/>
+        <Label Content="Fizikális érték:" HorizontalAlignment="Left" Margin="459,153,0,0" VerticalAlignment="Top"/>
+        <Label Content="Születési idő:" HorizontalAlignment="Left" Margin="461,117,0,0" VerticalAlignment="Top"/>
+        <Label Content="Nem:" HorizontalAlignment="Left" Margin="483,91,0,0" VerticalAlignment="Top"/>
+        <Button x:Name="fiu" Content="Férfi generálás" HorizontalAlignment="Left" Margin="91,195,0,0" VerticalAlignment="Top" Click="fiu_Click"/>
+        <Button x:Name="no" Content="Nő generálás" HorizontalAlignment="Left" Margin="261,195,0,0" VerticalAlignment="Top" Click="no_Click"/>
+        <Button x:Name="db" Content="Mentés adatbázisba" HorizontalAlignment="Left" Margin="483,267,0,0" VerticalAlignment="Top" Click="db_Click"/>
+        <Label Content="Születési idő megadása" HorizontalAlignment="Left" Margin="221,47,0,0" VerticalAlignment="Top"/>
+        <DatePicker x:Name="szulmeg" HorizontalAlignment="Left" Margin="233,80,0,0" VerticalAlignment="Top"/>
+
+    </Grid>
+</Window>
